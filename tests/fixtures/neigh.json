@@ -1,0 +1,1 @@
+[{"dst":"10.0.0.1","dev":"wlan0","lladdr":"00:11:22:33:44:55","state":["REACHABLE"]},{"dst":"10.0.0.7","dev":"wlan0","lladdr":"AA:BB:CC:DD:EE:07","state":["STALE"]},{"dst":"10.0.0.9","dev":"wlan0","state":["FAILED"]},{"dst":"fe80::1","dev":"wlan0","lladdr":"00:11:22:33:44:55","router":null,"state":["REACHABLE"]}]

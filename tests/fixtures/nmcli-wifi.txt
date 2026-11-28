@@ -1,0 +1,5 @@
+*:Home\:Net:AA\:BB\:CC\:00\:00\:01:36:80:WPA2 WPA3
+ ::AA\:BB\:CC\:00\:00\:02:6:94:WPA2
+ :Cafe Free:AA\:BB\:CC\:00\:00\:03:1:40:--
+ :Old Router:AA\:BB\:CC\:00\:00\:04:6:22:WEP
+ :Back\\slash:AA\:BB\:CC\:00\:00\:05:11:55:WPA1

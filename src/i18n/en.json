@@ -1,0 +1,10 @@
+{
+  "%n devices": { "one": "%n device", "other": "%n devices" },
+  "%n open ports": { "one": "%n open port", "other": "%n open ports" },
+  "%n on unusual ports": { "one": "%n on an unusual port", "other": "%n on unusual ports" },
+  "%n reachable from the network": { "one": "%n reachable from the network", "other": "%n reachable from the network" },
+  "Found %n devices.": { "one": "Found %n device.", "other": "Found %n devices." },
+  "Found %n open ports.": { "one": "Found %n open port.", "other": "Found %n open ports." },
+  "Scan finished: %n devices.": { "one": "Scan finished: %n device.", "other": "Scan finished: %n devices." },
+  "Checking what %n devices expose. This can take a few minutes…": { "one": "Checking what %n device exposes…", "other": "Checking what %n devices expose. This can take a few minutes…" }
+}

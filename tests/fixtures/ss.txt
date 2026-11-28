@@ -1,0 +1,11 @@
+tcp   LISTEN     0      4096         0.0.0.0:22         0.0.0.0:*     users:(("sshd",pid=812,fd=3))
+tcp   LISTEN     0      4096       127.0.0.1:631        0.0.0.0:*
+tcp   LISTEN     0      4096           [::1]:5432          [::]:*     users:(("postgres",pid=900,fd=7))
+udp   UNCONN     0      0            0.0.0.0:5353       0.0.0.0:*     users:(("avahi-daemon",pid=700,fd=12))
+udp   ESTAB      0      0     10.0.0.5%wlan0:68         10.0.0.1:67
+tcp   ESTAB      0      0           10.0.0.5:51000  93.184.216.34:443   users:(("firefox",pid=2000,fd=80))
+tcp   ESTAB      0      0           10.0.0.5:51001  93.184.216.34:443   users:(("firefox",pid=2000,fd=81))
+tcp   TIME-WAIT  0      0           10.0.0.5:51002  93.184.216.34:443
+tcp   ESTAB      0      0           10.0.0.5:51003   203.0.113.9:6667   users:(("weechat",pid=3000,fd=9))
+tcp   ESTAB      0      0          127.0.0.1:40000     127.0.0.1:5432   users:(("app",pid=4000,fd=5))
+tcp   ESTAB      0      0  [2001:db8::5]:51010 [2001:db8::80]:443  users:(("curl",pid=5000,fd=3))

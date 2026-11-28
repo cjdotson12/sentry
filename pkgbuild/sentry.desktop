@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Sentry
+Name[da]=Sentry
+Comment=See what's on your network and what this machine is talking to
+Comment[da]=Se hvad der er på dit netværk, og hvad denne maskine taler med
+Exec=sentry
+Icon=sentry
+Terminal=false
+Categories=Network;Security;Utility;
+Keywords=network;scan;nmap;wifi;security;
+StartupWMClass=sentry

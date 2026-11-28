@@ -1,0 +1,26 @@
+pkgname=sentry
+pkgver=0.1.0
+pkgrel=1
+pkgdesc="See what's on your network and what this machine is talking to"
+arch=('x86_64' 'aarch64')
+license=('MIT')
+depends=('qt6-base' 'qt6-declarative' 'qt6-wayland' 'nmap' 'iproute2' 'networkmanager' 'polkit')
+makedepends=('gcc' 'make')
+options=('!debug')
+source=()
+sha256sums=()
+
+build() {
+  cd "$startdir/.."
+  ./bin/build
+}
+
+package() {
+  cd "$startdir/.."
+  install -Dm755 build/sentry "$pkgdir/usr/bin/sentry"
+  install -Dm755 build/sentry-helper "$pkgdir/usr/lib/sentry/sentry-helper"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 "$startdir/sentry.svg" "$pkgdir/usr/share/icons/hicolor/scalable/apps/sentry.svg"
+  install -Dm644 "$startdir/sentry.desktop" "$pkgdir/usr/share/applications/sentry.desktop"
+  install -Dm644 "$startdir/org.omarchy.sentry.policy" "$pkgdir/usr/share/polkit-1/actions/org.omarchy.sentry.policy"
+}

@@ -1,0 +1,9 @@
+{
+  "open":       { "name": "Open", "risk": "high", "text": "No password and no encryption. Anyone nearby can see what you send unless every site and app uses HTTPS. Use a VPN here." },
+  "wep":        { "name": "WEP", "risk": "high", "text": "Encryption that can be broken in minutes. Treat it like an open network; if it's yours, switch the router to WPA2 or WPA3." },
+  "wpa1":       { "name": "WPA", "risk": "high", "text": "The first version of WPA, with known weaknesses. If it's yours, switch the router to WPA2 or WPA3." },
+  "wpa2":       { "name": "WPA2", "risk": "medium", "text": "Good encryption, as long as the password is long and not shared widely. WPA3 is stronger if your router supports it." },
+  "wpa2-wpa3":  { "name": "WPA2/WPA3", "risk": "low", "text": "Modern encryption, with WPA2 for older devices. A good setting." },
+  "wpa3":       { "name": "WPA3", "risk": "low", "text": "The strongest home Wi-Fi encryption today." },
+  "enterprise": { "name": "Enterprise (802.1X)", "risk": "low", "text": "Each person logs in with their own account, as at work or school. Strong when set up properly." }
+}

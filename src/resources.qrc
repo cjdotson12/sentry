@@ -1,0 +1,24 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="qmldir">qmldir</file>
+        <file alias="Main.qml">Main.qml</file>
+        <file alias="Style.qml">Style.qml</file>
+        <file alias="TuiText.qml">TuiText.qml</file>
+        <file alias="TuiPane.qml">TuiPane.qml</file>
+        <file alias="TuiList.qml">TuiList.qml</file>
+        <file alias="TuiBadge.qml">TuiBadge.qml</file>
+        <file alias="TuiSpinner.qml">TuiSpinner.qml</file>
+        <file alias="TuiStatusBar.qml">TuiStatusBar.qml</file>
+        <file alias="TuiOverlay.qml">TuiOverlay.qml</file>
+        <file alias="TuiHelpOverlay.qml">TuiHelpOverlay.qml</file>
+        <file alias="ActivityPane.qml">ActivityPane.qml</file>
+        <file alias="HomeView.qml">HomeView.qml</file>
+        <file alias="NetworkView.qml">NetworkView.qml</file>
+        <file alias="NetworkMap.qml">NetworkMap.qml</file>
+        <file alias="WifiTrafficView.qml">WifiTrafficView.qml</file>
+        <file alias="catalog/ports.json">catalog/ports.json</file>
+        <file alias="catalog/wifi.json">catalog/wifi.json</file>
+        <file alias="i18n/en.json">i18n/en.json</file>
+        <file alias="i18n/da.json">i18n/da.json</file>
+    </qresource>
+</RCC>

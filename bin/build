@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+
+ROOT="$(CDPATH= cd -- "$(dirname -- "$0")/.." && pwd)"
+mkdir -p "$ROOT/build"
+cd "$ROOT/build"
+
+qmake6 "$ROOT/sentry.pro"
+make -j"$(nproc)"
+
+# The helper gets its own Makefile so the two projects share build/.
+qmake6 -o Makefile.helper "$ROOT/sentry-helper.pro"
+make -f Makefile.helper -j"$(nproc)"
+
+echo "Built $ROOT/build/sentry and $ROOT/build/sentry-helper"
